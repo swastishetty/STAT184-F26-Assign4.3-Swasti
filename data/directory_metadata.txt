@@ -1,0 +1,1 @@
+This folder is reserved for data files used by the STAT 184 assignment code. The .gitkeep file keeps the folder visible in the repository. Any local data files added here are excluded from GitHub using .gitignore.
